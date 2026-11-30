@@ -184,4 +184,6 @@ photos:
     tags: [nissan]
   - src: /assets/images/2026-11-21-Vicdrift-DriftX/088.jpg
     tags: [nissan]
+  - src: /assets/images/2026-11-21-Vicdrift-DriftX/089.jpg
+    tags: [ford]
 ---
