@@ -160,4 +160,6 @@ photos:
     tags: [mazda]
   - src: /assets/images/2026-12-05-Rotary-Revival/076.jpg
     tags: [mazda]
+  - src: /assets/images/2026-12-05-Rotary-Revival/077.jpg
+    tags: [mazda]
 ---
