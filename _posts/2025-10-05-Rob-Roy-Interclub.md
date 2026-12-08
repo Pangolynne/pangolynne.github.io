@@ -65,7 +65,7 @@ photos:
   - src: /assets/images/2025-10-05-Rob-Roy-Interclub/028.jpg
     tags: [mg]
   - src: /assets/images/2025-10-05-Rob-Roy-Interclub/029.jpg
-    tags: [libre]
+    tags: [hyperracer]
   - src: /assets/images/2025-10-05-Rob-Roy-Interclub/030.jpg
     tags: [mg]
   - src: /assets/images/2025-10-05-Rob-Roy-Interclub/031.jpg
