@@ -43,7 +43,7 @@ photos:
   - src: /assets/images/2024-11-23-Geelong-Revival/017.jpg
     tags: [openwheel]
   - src: /assets/images/2024-11-23-Geelong-Revival/018.jpg
-    tags: [datsun]
+    tags: [mazda]
   - src: /assets/images/2024-11-23-Geelong-Revival/019.jpg
     tags: []
   - src: /assets/images/2024-11-23-Geelong-Revival/020.jpg
