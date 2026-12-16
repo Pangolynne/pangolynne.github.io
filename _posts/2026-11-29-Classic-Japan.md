@@ -5,7 +5,7 @@ location: Cruden Farm
 categories: shows
 tags: []
 
-image: /assets/images/2026-11-29-Classic-Japan/052.jpg
+image: /assets/images/2026-11-29-Classic-Japan/049.jpg
 
 photos:
   - src: /assets/images/2026-11-29-Classic-Japan/001.jpg
